@@ -1,0 +1,48 @@
+*{
+    margin: 0;
+    padding:0;
+    box-sizing: border-box;
+}
+/*背景容器*/
+#bkground{
+    background-image: url(../img/xiaogo.jpg) ;
+    background-repeat: no-repeat;
+    background-position: center center;
+    background-size: cover;/*保证铺满整个容器，保持比例不变*/
+    background-attachment: fixed;/*让图片固定*/
+    min-height: 100vh;/*强制占满整个浏览器高度*/
+    display: flex;/*弹性布局*/
+    justify-content: center;/*让卡片水平居中*/
+    align-items: center;/*让卡片垂直居中*/
+}
+.container{
+    background-color: rgba(255,255,255,0.2);/*半透明*/
+    width:500px;
+    padding:40px 30px;
+    border:4px solid aliceblue;
+    border-radius: 15px;
+    box-shadow: 0 4px 12px rgba(74,144,226,0.15); /*阴影*/
+    text-align: center;
+}
+.avatar{
+    width: 200px;
+    height: 200px;
+    border:3px solid #add8e6;
+    border-radius: 50%;
+    object-fit: cover;/*防止图片变形*/
+}
+.btn{
+    display: inline-block;
+    padding:12px 30px;
+    color: black;
+    font-size: 16px;
+    margin-top: 30px;
+    border:2px solid black;
+    border-radius: 30px;
+    text-decoration: none;
+}
+h1,h2,p{
+    margin-top: 20px;
+    color:black;
+    text-shadow:0 1px 3px rgba(235, 233, 239, 0.7)
+}
